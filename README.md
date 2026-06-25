@@ -1,3 +1,3 @@
-Nama : Yehezkiel Juandro Metta
-NIM  : 312210376
-Kelas: I241E
+# Nama : Yehezkiel Juandro Metta <br>
+# NIM  : 312210376 <br>
+# Kelas: I241E <br>
